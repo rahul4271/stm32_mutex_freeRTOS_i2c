@@ -1,0 +1,3 @@
+../Core/Src/freertos.c:41:6:vApplicationGetIdleTaskMemory	24	static
+../Core/Src/freertos.c:83:6:StartDisplayTask	72	static
+../Core/Src/freertos.c:158:6:StartCounterTask	16	static
